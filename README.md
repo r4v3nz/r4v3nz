@@ -1,34 +1,34 @@
 <img src="assets/r4v3nz.svg" width="100%" alt="r4v3nz" />
 
-# Vinicius Rodrigues, engenheiro de software
+# Vinicius Rodrigues, software engineer
 
-Levo sistemas da ideia à produção: produto, backend, frontend, infraestrutura e aprendizado de máquina. Hoje, na NG Promotora, opero aplicações com picos de 7 mil requisições por minuto. Cursei Segurança da Informação e aplico esse conhecimento no que desenvolvo.
+I take systems from idea to production: product, backend, frontend, infrastructure and machine learning. At NG Promotora, I operate applications that peak at 7,000 requests per minute. I studied Information Security and apply that knowledge to what I build.
 
-[LinkedIn](https://www.linkedin.com/in/viniciusrodriguesjose/) · [E-mail](mailto:vinicius.rjose@outlook.com) · [TryHackMe](https://tryhackme.com/p/r4v3nz) · [English](README.en.md)
+[LinkedIn](https://www.linkedin.com/in/viniciusrodriguesjose/) · [Email](mailto:vinicius.rjose@outlook.com) · [TryHackMe](https://tryhackme.com/p/r4v3nz) · [Português](README.pt-BR.md)
 
-## Projetos
+## Work
 
-**[Corby](https://corby.g9promotora.com.br)**, plataforma por assinatura para vendedores de crédito, em fase piloto.<br>
-O webhook de pagamento só avisa: o crédito entra depois que o sistema confirma o valor no gateway. O saldo é um extrato conferido todos os dias. `Laravel` `Redis` `Next.js`
+**[Corby](https://corby.g9promotora.com.br)**, a subscription platform for credit sellers, in pilot.<br>
+Payment webhooks only notify: credit is recorded after the system confirms the amount at the gateway. Balances are a ledger, checked daily. `Laravel` `Redis` `Next.js`
 
-**[Clube G9](https://clube.g9promotora.com.br)**, programa de indicação com saque via Pix, em produção.<br>
-O banco de dados garante um único saque em andamento por pessoa, mesmo com dois toques simultâneos. `Next.js` `TypeScript` `Laravel`
+**[Clube G9](https://clube.g9promotora.com.br)**, a referral program with Pix withdrawals, in production.<br>
+The database guarantees a single open withdrawal per person, even with simultaneous taps. `Next.js` `TypeScript` `Laravel`
 
-**Argon**, sistema interno que reúne mais de dez integrações bancárias, em produção.<br>
-Cada banco tem fila própria. Se um deles fica lento, os outros continuam respondendo. `Laravel` `Horizon` `Next.js`
+**Argon**, an internal system with more than ten bank integrations, in production.<br>
+Each bank has its own queue. If one slows down, the others keep responding. `Laravel` `Horizon` `Next.js`
 
-**Plataforma de leads**, projetada para 300 mil leads por dia.<br>
-A fila fica no PostgreSQL, sem broker: o lead e a tarefa são gravados na mesma transação. `Go` `PostgreSQL` `OpenTelemetry`
+**Lead platform**, designed for 300,000 leads per day.<br>
+The queue lives in PostgreSQL, with no broker: the lead and its job are written in the same transaction. `Go` `PostgreSQL` `OpenTelemetry`
 
-**Modelo de aprovação**, que prioriza consultas pagas a bancos.<br>
-No teste offline, manteve 99% das aprovações com 39% menos consultas. `Python` `CatBoost`
+**Approval model**, which prioritizes paid bank queries.<br>
+In offline testing, it kept 99% of approvals with 39% fewer queries. `Python` `CatBoost`
 
-<sub>O código desses projetos é privado. Posso explicar as decisões técnicas em uma conversa.</sub>
+<sub>The code for these projects is private. I'm happy to walk through the technical decisions.</sub>
 
-## Tecnologias
+## Technologies
 
 <img src="assets/stack.svg" width="100%" alt="Go, TypeScript, PHP, Python, Laravel, Next.js, React, PostgreSQL, Redis, Docker, Amazon S3, Linux" />
 
-## Commits no último ano
+## Commits over the past year
 
-<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg?v=2" width="100%" alt="Cobrinha percorrendo o calendário de commits do último ano" />
+<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg?v=2" width="100%" alt="Snake moving through the commit calendar of the past year" />
