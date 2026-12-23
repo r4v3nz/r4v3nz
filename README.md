@@ -1,40 +1,30 @@
-<h4 align="left">Fullstack Developer | Cybersecurity Enthusiast</h4>
+<img src="assets/r4v3nz.svg" width="100%" alt="r4v3nz" />
 
-###
+# Vinicius Rodrigues, engenheiro de software
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/viniciusrodriguesjose/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://tryhackme.com/p/r4v3nz" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=88cc14&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="tryhackme logo"  />
-  </a>
-</div>
+Levo sistemas da ideia à produção: produto, backend, frontend, infraestrutura e aprendizado de máquina. Hoje, na NG Promotora, opero aplicações com picos de 7 mil requisições por minuto. Tenho base em Segurança da Informação.
 
-###
+[LinkedIn](https://www.linkedin.com/in/viniciusrodriguesjose/) · [E-mail](mailto:vinicius.rjose@outlook.com) · [TryHackMe](https://tryhackme.com/p/r4v3nz) · [English](README.en.md)
 
-<img align="left" height="120" src="https://i.pinimg.com/originals/85/ec/ec/85ececb43b933bfd7e3a567c8235725d.jpg"  />
+## Projetos
 
-###
+**[Corby](https://corby.g9promotora.com.br)**, plataforma por assinatura para vendedores de crédito, em fase piloto.<br>
+O webhook de pagamento só avisa: o crédito entra depois que o sistema confirma o valor no gateway. O saldo é um extrato conferido todos os dias. `Laravel` `Redis` `Next.js`
 
-<div align="left">
-  <img src="https://cdn.simpleicons.org/laravel/FF2D20" height="30" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-</div>
+**[Clube G9](https://clube.g9promotora.com.br)**, programa de indicação com saque via Pix, em produção.<br>
+O banco de dados garante um único saque em andamento por pessoa, mesmo com dois toques simultâneos. `Next.js` `TypeScript` `Laravel`
 
-###
+**Argon**, sistema interno que reúne mais de dez integrações bancárias, em produção.<br>
+Cada banco tem fila própria. Se um deles fica lento, os outros continuam respondendo. `Laravel` `Horizon` `Next.js`
 
-<br clear="both">
+**Plataforma de leads**, projetada para 300 mil leads por dia.<br>
+A fila fica no PostgreSQL, sem broker: o lead e a tarefa são gravados na mesma transação. `Go` `PostgreSQL` `OpenTelemetry`
 
-<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg" alt="Snake animation" />
+**Modelo de aprovação**, que prioriza consultas pagas a bancos.<br>
+No teste offline, manteve 99% das aprovações com 39% menos consultas. `Python` `CatBoost`
 
-###
+<sub>O código desses projetos é privado. Posso explicar as decisões técnicas em uma conversa.</sub>
+
+## Tecnologias
+
+<img src="assets/stack.svg" width="100%" alt="Go, TypeScript, PHP, Python, Laravel, Next.js, React, PostgreSQL, Redis, Docker, Amazon S3, Linux" />
