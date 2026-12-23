@@ -6,7 +6,7 @@ I take systems from idea to production: product, backend, frontend, infrastructu
 
 > Levo sistemas da ideia à produção: produto, backend, frontend, infraestrutura e aprendizado de máquina. Na NG Promotora, opero aplicações com picos de 7 mil requisições por minuto. Cursei Segurança da Informação e aplico esse conhecimento no que desenvolvo.
 
-[LinkedIn](https://www.linkedin.com/in/viniciusrodriguesjose/) · [Email](mailto:vinicius.rjose@outlook.com) · [TryHackMe](https://tryhackme.com/p/r4v3nz)
+**[Portfolio](https://r4v3nz.github.io/en/) · [Portfólio](https://r4v3nz.github.io/)** · [LinkedIn](https://www.linkedin.com/in/viniciusrodriguesjose/) · [Email](mailto:vinicius.rjose@outlook.com) · [TryHackMe](https://tryhackme.com/p/r4v3nz)
 
 ## Work · Projetos
 
