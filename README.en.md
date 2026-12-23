@@ -31,4 +31,4 @@ In offline testing, it kept 99% of approvals with 39% fewer queries. `Python` `C
 
 ## Commits over the past year
 
-<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg" width="100%" alt="Snake moving through the commit calendar of the past year" />
+<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg?v=2" width="100%" alt="Snake moving through the commit calendar of the past year" />

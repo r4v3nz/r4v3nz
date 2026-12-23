@@ -31,4 +31,4 @@ No teste offline, manteve 99% das aprovações com 39% menos consultas. `Python`
 
 ## Commits no último ano
 
-<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg" width="100%" alt="Cobrinha percorrendo o calendário de commits do último ano" />
+<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg?v=2" width="100%" alt="Cobrinha percorrendo o calendário de commits do último ano" />
