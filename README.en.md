@@ -2,7 +2,7 @@
 
 # Vinicius Rodrigues, software engineer
 
-I take systems from idea to production: product, backend, frontend, infrastructure and machine learning. At NG Promotora, I operate applications that peak at 7,000 requests per minute. I have a background in Information Security.
+I take systems from idea to production: product, backend, frontend, infrastructure and machine learning. At NG Promotora, I operate applications that peak at 7,000 requests per minute. I studied Information Security and apply that knowledge to what I build.
 
 [LinkedIn](https://www.linkedin.com/in/viniciusrodriguesjose/) · [Email](mailto:vinicius.rjose@outlook.com) · [TryHackMe](https://tryhackme.com/p/r4v3nz) · [Português](README.md)
 

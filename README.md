@@ -2,7 +2,7 @@
 
 # Vinicius Rodrigues, engenheiro de software
 
-Levo sistemas da ideia à produção: produto, backend, frontend, infraestrutura e aprendizado de máquina. Hoje, na NG Promotora, opero aplicações com picos de 7 mil requisições por minuto. Tenho base em Segurança da Informação.
+Levo sistemas da ideia à produção: produto, backend, frontend, infraestrutura e aprendizado de máquina. Hoje, na NG Promotora, opero aplicações com picos de 7 mil requisições por minuto. Cursei Segurança da Informação e aplico esse conhecimento no que desenvolvo.
 
 [LinkedIn](https://www.linkedin.com/in/viniciusrodriguesjose/) · [E-mail](mailto:vinicius.rjose@outlook.com) · [TryHackMe](https://tryhackme.com/p/r4v3nz) · [English](README.en.md)
 
