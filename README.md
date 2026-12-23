@@ -14,9 +14,9 @@ I take systems from idea to production: product, backend, frontend, infrastructu
 
 `Laravel` `Redis` `Next.js`
 
-A subscription platform for credit sellers, in pilot. Payment webhooks only notify: credit is recorded after the system confirms the amount at the gateway. Balances are a ledger, checked daily.
+A subscription platform for credit sellers. Payment webhooks only notify: credit is recorded after the system confirms the amount at the gateway. Balances are a ledger, checked daily.
 
-> Plataforma por assinatura para vendedores de crédito, em fase piloto. O webhook de pagamento só avisa: o crédito entra depois que o sistema confirma o valor no gateway. O saldo é um extrato conferido todos os dias.
+> Plataforma por assinatura para vendedores de crédito. O webhook de pagamento só avisa: o crédito entra depois que o sistema confirma o valor no gateway. O saldo é um extrato conferido todos os dias.
 
 ### [Clube G9](https://clube.g9promotora.com.br)
 
