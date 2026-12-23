@@ -28,3 +28,7 @@ No teste offline, manteve 99% das aprovações com 39% menos consultas. `Python`
 ## Tecnologias
 
 <img src="assets/stack.svg" width="100%" alt="Go, TypeScript, PHP, Python, Laravel, Next.js, React, PostgreSQL, Redis, Docker, Amazon S3, Linux" />
+
+## Commits no último ano
+
+<img src="https://raw.githubusercontent.com/r4v3nz/r4v3nz/output/snake.svg" width="100%" alt="Cobrinha percorrendo o calendário de commits do último ano" />
